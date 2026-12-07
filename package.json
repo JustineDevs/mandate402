@@ -83,7 +83,7 @@
     "@typescript-eslint/eslint-plugin": "^8.32.1",
     "@typescript-eslint/parser": "^8.32.1",
     "autoprefixer": "^10.5.0",
-    "drizzle-kit": "^0.31.5",
+    "drizzle-kit": "^0.31.11",
     "eslint": "^9.26.0",
     "lefthook": "^1.7.21",
     "lightningcss-win32-x64-msvc": "1.32.0",
