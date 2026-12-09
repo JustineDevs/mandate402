@@ -21,8 +21,8 @@ importers:
         specifier: ^16.5.0
         version: 16.6.1
       viem:
-        specifier: ^2.30.0
-        version: 2.49.2(zod@3.25.76)
+        specifier: ^2.51.0
+        version: 2.58.10(zod@3.25.76)
 
 packages:
 
@@ -82,24 +82,27 @@ packages:
     peerDependencies:
       ws: '*'
 
-  ox@0.14.20:
-    resolution: {integrity: sha512-rby38C3nDn8eQkf29Zgw4hkCZJ64Qqi0zRPWL8ENUQ7JVuoITqrVtwWQgM/He19SCMUEc7hS/Sjw0jIOSLJhOw==}
+  ox@0.14.67:
+    resolution: {integrity: sha512-6v6UlwgsmiyTujZp0aVDuN8uIBAtl/QZadBADFRZ2zp1+CM9TqDzd+rPKJ5PYvWPlCvz8JvoO9dTr42+1PhBhA==}
     peerDependencies:
       typescript: '>=5.4.0'
     peerDependenciesMeta:
       typescript:
         optional: true
 
-  viem@2.49.2:
-    resolution: {integrity: sha512-nZQTExZDZfxdz2NZnl70t41Mb4/jENt3AkVsVcHO18Jkgcg1VytEpWxLkqp7OC1vW8a4h3CYZPfwnAq/E+gf4A==}
+  viem@2.58.10:
+    resolution: {integrity: sha512-/jbUhu/aKTMT7E//ooGfW1UH2kcGgs42INvx1+HhsY4DHeGFiom/NU5rI/Fzl01GsMuLaMc/TflEX425AGxe4A==}
     peerDependencies:
+      mppx: '>=0.17.0'
       typescript: '>=5.0.4'
     peerDependenciesMeta:
+      mppx:
+        optional: true
       typescript:
         optional: true
 
-  ws@8.18.3:
-    resolution: {integrity: sha512-PEIGCY5tSlUt50cqyMXfCzX+oOPqN0vuGqWzbcJ2xvnkzkq46oOpz7dQaTDBdfICb4N14+GARUDw2XV2N4tvzg==}
+  ws@8.23.1:
+    resolution: {integrity: sha512-1rzWDSN0NOi3tpwgHsQExjWRoKUGtjCkJ2gZRaaRtzhYLboMytOI9pj9PU7yCgY37auqdd4OyLofZDbkeuZmPA==}
     engines: {node: '>=10.0.0'}
     peerDependencies:
       bufferutil: ^4.0.1
@@ -145,10 +148,11 @@ snapshots:
   '@x402/evm@2.12.0':
     dependencies:
       '@x402/core': 2.12.0
-      viem: 2.49.2(zod@3.25.76)
+      viem: 2.58.10(zod@3.25.76)
       zod: 3.25.76
     transitivePeerDependencies:
       - bufferutil
+      - mppx
       - typescript
       - utf-8-validate
 
@@ -164,11 +168,11 @@ snapshots:
 
   eventemitter3@5.0.1: {}
 
-  isows@1.0.7(ws@8.18.3):
+  isows@1.0.7(ws@8.23.1):
     dependencies:
-      ws: 8.18.3
+      ws: 8.23.1
 
-  ox@0.14.20(zod@3.25.76):
+  ox@0.14.67(zod@3.25.76):
     dependencies:
       '@adraffy/ens-normalize': 1.11.1
       '@noble/ciphers': 1.3.0
@@ -181,21 +185,21 @@ snapshots:
     transitivePeerDependencies:
       - zod
 
-  viem@2.49.2(zod@3.25.76):
+  viem@2.58.10(zod@3.25.76):
     dependencies:
       '@noble/curves': 1.9.1
       '@noble/hashes': 1.8.0
       '@scure/bip32': 1.7.0
       '@scure/bip39': 1.6.0
       abitype: 1.2.3(zod@3.25.76)
-      isows: 1.0.7(ws@8.18.3)
-      ox: 0.14.20(zod@3.25.76)
-      ws: 8.18.3
+      isows: 1.0.7(ws@8.23.1)
+      ox: 0.14.67(zod@3.25.76)
+      ws: 8.23.1
     transitivePeerDependencies:
       - bufferutil
       - utf-8-validate
       - zod
 
-  ws@8.18.3: {}
+  ws@8.23.1: {}
 
   zod@3.25.76: {}
